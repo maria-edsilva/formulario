@@ -1,0 +1,8 @@
+CRUD FORMULARIO
+- foto
+-nome 
+-turma
+- formulario
+-lista
+- tempo / crud
+-grafico 

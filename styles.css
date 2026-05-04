@@ -1,0 +1,218 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  flex: 1;
+  min-width: 300px;
+}
+
+h1 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+h2 {
+  color: #555;
+  margin-bottom: 15px;
+  font-size: 18px;
+  border-bottom: 2px solid #ffaad9;
+  padding-bottom: 8px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #ffa1fa;
+}
+
+button {
+  background: #ffa1fa;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #f0a4f7;
+}
+
+#lista-alunos {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.aluno-item {
+  background: #f8f9fa;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.aluno-item:hover {
+  background: #e9ecef;
+}
+
+.aluno-foto {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #f0bde5;
+}
+
+.aluno-info {
+  flex: 1;
+}
+
+.aluno-nome {
+  font-weight: bold;
+  color: #333;
+  font-size: 14px;
+}
+
+.aluno-detalhes {
+  font-size: 11px;
+  color: #666;
+  margin-top: 3px;
+}
+
+.aluno-acoes {
+  display: flex;
+  gap: 5px;
+}
+
+.btn-editar {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.btn-excluir {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.btn-editar:hover {
+  background: #218838;
+}
+
+.btn-excluir:hover {
+  background: #c82333;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.stat-box {
+  background: #eb9fe0;
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.stat-value {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.stat-label {
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+
+canvas {
+  max-height: 300px;
+  margin-top: 15px;
+}
+
+
+#lista-alunos::-webkit-scrollbar {
+  width: 6px;
+}
+
+#lista-alunos::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+#lista-alunos::-webkit-scrollbar-thumb {
+  background: #e9bce5;
+  border-radius: 10px;
+}
+
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+  
+  .aluno-item {
+    flex-wrap: wrap;
+  }
+  
+  .aluno-acoes {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
